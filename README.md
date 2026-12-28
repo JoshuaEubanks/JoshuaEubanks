@@ -1,4 +1,4 @@
-# Josh Eubanks
+# Joshua Eubanks
 
 Lead System Administrator at [Paragon](https://theparagonfirm.com) and founder of [BlueFoxHost](https://bluefoxhost.com).
 
